@@ -25,3 +25,38 @@ S2M2: https://github.com/junhong-3dv/s2m2
 Stereo Anywhere: https://github.com/bartn8/stereoanywhere 
 
 Foundation Stereo: https://github.com/NVlabs/FoundationStereo
+______
+# ec500_final_project_team1
+ec500_final_project_team1
+Middlebury Dataset Download Instructions for Foundation Stereo:\
+(No special packages required)\
+1. Run "python3 dataset_maker_v4.py"\
+2. "dataset" path will be created and the 2014 Middlebury Dataset will be downloaded, unzipped, and parsed\
+\
+Running FoundationStereo:\
+1. Navigate to large_models/FoundationStereo/
+2. Run "conda env create -f environment.yml"
+3. Run "conda run -n foundation_stereo pip install flash-attn"
+4. Run "conda activate foundation_stereo"
+5. Download model weights from NVlabs here https://drive.google.com/drive/folders/1VhPebc_mMxWKccrv7pdQLTvXYVcLYpsf?usp=sharing and place in ./pretrained_models/
+6. Change DATASET_PATH in middlebury_data_loop.py
+7. Change MODEL in middlebury_data_loop.py
+8. Run "python scripts/middlebury_data_loop.py"
+9. View outputs in dataset folder in respective image folders
+
+Running Fast-FoundationStereo (Pytorch):
+1. Navigate to large_models/Fast-FoundationStereo/
+2. Run "conda create -n ffs python=3.12 && conda activate ffs"
+3. Run "pip install torch==2.6.0 torchvision==0.21.0 xformers --index-url https://download.pytorch.org/whl/cu124"
+4. Run "pip install -r requirements.txt"
+5. Download model weights from here https://drive.google.com/drive/folders/1HuTt7UIp7gQsMiDvJwVuWmKpvFzIIMap and place in ./weights/
+6. Change DATASET_PATH in middlebury_data_loop_v3.py
+7. Change MODEL in middlebury_data_loop_v3.py
+8. Run "python scripts/middlebury_data_loop_v3.py"
+9. View outputs in dataset folder in respective image folders
+
+Running Fast-FoundationStereo (ONNX)
+1. Run steps 1-5 of Pytorch instructions
+2. Run "python scripts/make_single_onnx.py --model_dir weights/23-36-37/model_best_bp2_serialize.pth --save_path output/ --height 512 --width 736 --valid_iters 8 --max_disp 320" with desired model directory
+3. Change DATASET_PATH in middlebury_data_loop_v3_onnx.py
+4. Change MODEL in middlebury_data_loop_v3_onnx.py
