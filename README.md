@@ -1,30 +1,23 @@
 # ec500_final_project_team1
+
+Orienteering in the Repo
+---
 Instructions are model specific. See the large_models for the three large models (s2m2, foundation stereo, and stereo anywhere) and see small_models for the two smaller models (fast foundation stereo, Lite Any Stereo v2). Also see FoundationStereo instructions below
-
-
-Middlebury Dataset Download Instructions:
-
-On a linux machine, run the follopwing bash commands
-______
-mkdir -p data/middlebury2021 && cd data/middlebury2021
-
-wget https://vision.middlebury.edu/stereo/data/scenes2021/zip/all.zip   # 403.7 MiB
-
-unzip -q all.zip && cd ../..
-
-find data/middlebury2021 -name calib.txt | wc -l   # expect 24
-______
-Middlebury dataset is large and cannot be stored on github. 
 
 For guides on how to run the three models in our project, including how to download the Middlebury 2021 Dataset and how to quantize Lite Any Stereo v2, see the downloading_and_quantization_instructions folder!
 
-Otherwise you can see the three models directly as cloned from their respective github pages.
+Otherwise you can see the three models in large_models and small_models directly as cloned from their respective github pages.
 
 S2M2: https://github.com/junhong-3dv/s2m2
 
 Stereo Anywhere: https://github.com/bartn8/stereoanywhere 
 
 Foundation Stereo: https://github.com/NVlabs/FoundationStereo
+
+Lite Any Stereo V2: https://tomtomtommi.github.io/LiteAnyStereoV2/
+
+Fast Foundation Stereo: https://github.com/nvlabs/fast-foundationstereo
+
 ______
 
 Dataset Download and Per Model Abbreviated Instructions
