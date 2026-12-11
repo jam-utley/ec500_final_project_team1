@@ -51,6 +51,9 @@ Running Fast-FoundationStereo (Pytorch):
 
 Running Fast-FoundationStereo (ONNX)
 1. Run steps 1-5 of Pytorch instructions
-2. Run "python scripts/make_single_onnx.py --model_dir weights/23-36-37/model_best_bp2_serialize.pth --save_path output/ --height 512 --width 736 --valid_iters 8 --max_disp 320" with desired model directory
+2. Download custom models including quantized from here https://drive.google.com/drive/folders/1sWQSpKKC5YsirL9EdbOMpNMfmulCqxMF?usp=sharing
 3. Change DATASET_PATH in middlebury_data_loop_v3_onnx.py
-4. Change MODEL in middlebury_data_loop_v3_onnx.py
+4. Change MODEL in middlebury_data_loop_v3_onnx.py to desired
+5. Change CONFIG_FILE in middlebury_data_loop_v3_onnx.py to matching .yml for model
+6. Run "python scripts/middlebury_data_loop_v3_onnx.py"
+7. View outputs in dataset folder in respective image folders
