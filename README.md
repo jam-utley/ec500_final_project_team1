@@ -1,5 +1,4 @@
 # ec500_final_project_team1
----
 Instructions are model specific. See the large_models for the three large models (s2m2, foundation stereo, and stereo anywhere) and see small_models for the two smaller models (fast foundation stereo, Lite Any Stereo v2). Also see FoundationStereo instructions below
 
 For guides on how to run the three models in our project, including how to download the Middlebury 2021 Dataset and how to quantize Lite Any Stereo v2, see the downloading_and_quantization_instructions folder!
