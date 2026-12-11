@@ -26,12 +26,12 @@ Stereo Anywhere: https://github.com/bartn8/stereoanywhere
 
 Foundation Stereo: https://github.com/NVlabs/FoundationStereo
 ______
-Middlebury Dataset Download Instructions for Foundation Stereo:\
-(No special packages required)\
-1. Run "python3 dataset_maker_v4.py"\
+Middlebury Dataset Download Instructions for Foundation Stereo:
+(No special packages required)
+1. Run "python3 dataset_maker_v4.py"
 2. "dataset" path will be created and the 2014 Middlebury Dataset will be downloaded, unzipped, and parsed\
-\
-Running FoundationStereo:\
+
+Running FoundationStereo:
 1. Navigate to large_models/FoundationStereo/
 2. Run "conda env create -f environment.yml"
 3. Run "conda run -n foundation_stereo pip install flash-attn"
