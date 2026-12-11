@@ -16,7 +16,7 @@ find data/middlebury2021 -name calib.txt | wc -l   # expect 24
 ______
 Middlebury dataset is large and cannot be stored on github. 
 
-For guides on how to run the three models in our project, including how to download the Middlebury 2021 Dataset and how to quantize Lite Any Stereo v2, see the quantization and tutorials folder!
+For guides on how to run the three models in our project, including how to download the Middlebury 2021 Dataset and how to quantize Lite Any Stereo v2, see the downloading_and_quantization_tutorials folder!
 
 Otherwise you can see the three models directly as cloned from their respective github pages.
 
