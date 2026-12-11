@@ -1,5 +1,6 @@
 # ec500_final_project_team1
-Instructions are model specific. See the models_to_baseline for the three large models (s2m2, foundation stereo, and stereo anywhere) and see small_models for the two smaller models (fast foundation stereo, Lite Any Stereo v2).
+Instructions are model specific. See the large_models for the three large models (s2m2, foundation stereo, and stereo anywhere) and see small_models for the two smaller models (fast foundation stereo, Lite Any Stereo v2).
+
 
 Middlebury Dataset Download Instructions:
 
