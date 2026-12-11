@@ -26,6 +26,9 @@ Stereo Anywhere: https://github.com/bartn8/stereoanywhere
 
 Foundation Stereo: https://github.com/NVlabs/FoundationStereo
 ______
+
+Dataset Download and Per Model Abbreviated Instructions
+---
 Middlebury Dataset Download Instructions for Foundation Stereo:
 (No special packages required)
 1. Run "python3 dataset_maker_v4.py"
