@@ -1,5 +1,5 @@
 # ec500_final_project_team1
-Instructions are model specific. See the large_models for the three large models (s2m2, foundation stereo, and stereo anywhere) and see small_models for the two smaller models (fast foundation stereo, Lite Any Stereo v2).
+Instructions are model specific. See the large_models for the three large models (s2m2, foundation stereo, and stereo anywhere) and see small_models for the two smaller models (fast foundation stereo, Lite Any Stereo v2). Also see FoundationStereo instructions below
 
 
 Middlebury Dataset Download Instructions:
@@ -26,8 +26,6 @@ Stereo Anywhere: https://github.com/bartn8/stereoanywhere
 
 Foundation Stereo: https://github.com/NVlabs/FoundationStereo
 ______
-# ec500_final_project_team1
-ec500_final_project_team1
 Middlebury Dataset Download Instructions for Foundation Stereo:\
 (No special packages required)\
 1. Run "python3 dataset_maker_v4.py"\
